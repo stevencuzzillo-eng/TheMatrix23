@@ -3,8 +3,8 @@ window.MATRIX_CONFIG = {
   displayDate: "SATURDAY, 31 DECEMBER 2026",
   eventDateISO: "2026-12-31T19:00:00+11:00",
   displayTime: "7:00 PM",
-  venue: "LIBATIONS HQ\n123 REALITY LANE\nTHE MATRIX",
-  dressCode: "MATRIX ELEGANT",
+  venue: "LIBATIONS HQ\4B 2 CURRIE CRES\GRIFFITH ACT",
+  dressCode: "MATRIX CORE",
   briefing: [
     "The signal has found you.",
     "You have been selected to join us for one night beyond the simulation.",
